@@ -25,7 +25,7 @@ services:
       start_period: 15s
 
   jwt:
-    image: ghcr.io/element-hq/lk-jwt-service:0.10.0@sha256:b821befeb148929825f1a9059253d9faa0764991f45c07a91db5ad21a81c2dde
+    image: ghcr.io/element-hq/lk-jwt-service:0.10.1@sha256:52f52d95aa999f225dc38bd69ac521a73cda7379388b9f80acba5961fa6e94c9
     environment:
       # 发给客户端的 SFU 地址：和插件页同源，经网页入口的反代到 livekit:7880
       LIVEKIT_URL: ${WONTON_APP_URL}/livekit/sfu
